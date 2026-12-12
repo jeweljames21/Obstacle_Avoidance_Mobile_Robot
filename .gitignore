@@ -1,0 +1,26 @@
+# Personal Wi-Fi credentials
+**/wifi_secrets.h
+.env
+
+# Compiled firmware
+*.bin
+*.elf
+*.hex
+*.map
+
+# Build directories
+build/
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# ROS 2 generated files
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
